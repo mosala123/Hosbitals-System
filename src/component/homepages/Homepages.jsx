@@ -6,23 +6,23 @@ import images2 from '../../../public/images/anmation.png';
 
 const Homepages = () => {
     return (
-        <div className="homepage pb-5" >
-            <div className='container'>
+        <section className="homepage" >
+            <div className="container position-relative">
                 <img className='images1' src={images1} alt="background animation" />
                 <img className='images2' src={images2} alt="background animation" />
 
-                <div className="container row d-flex align-items-center justify-content-center" style={{ height: "100vh" }}>
-                    <div className="col-lg-6 col-md-12 col-sm-12   text-lg-start py-md-5 py-sm-5">
-                        <p className='  fw-bold fs-2 ' style={{color:"#ef7633"}}>We Provide All Health Care Solution</p>
-                        <h2 className='text-primary fw-bold fs-1'>Protect Your Health And Take Care Of Your Health</h2>
-                        <button className='btn btn-primary mt-3 px-4 py-2 fs-5'>Read More</button>
+                <div className="row d-flex align-items-center justify-content-center" style={{ minHeight: "100vh" }}>
+                    <div className="col-lg-6 col-md-12 col-sm-12 text-lg-start py-md-5 py-sm-5 d-flex flex-column justify-content-center">
+                        <p className='fw-bold fs-2 section-title' style={{ color: "#FF6B35", marginBottom: "15px" }}>We Provide All Health Care Solutions</p>
+                        <h1 className='fw-bold section-heading' style={{ color: "#1A1A2E", marginBottom: "20px" }}>Protect Your Health And Take Care Of Your Well-Being</h1>
+                        <button className='btn btn-primary align-self-start mt-3 px-4 py-2 fs-5'>Learn More</button>
                     </div>
                     <div className="homepage-image col-lg-6 col-md-12 col-sm-12 text-center">
                         <img src={imageshomepage} alt="Doctor" />
                     </div>
                 </div>
             </div>
-        </div>
+        </section>
     )
 }
 

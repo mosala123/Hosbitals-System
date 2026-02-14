@@ -4,174 +4,155 @@ import image4 from "../../../public/images/about11.png";
 import image2 from "../../../public/images/pic-3.fa689b1037dbf69567a3.jpg";
 import image1 from "../../../public/images/pic-1.ad1ed7ee8284087fe9ee.jpg";
 import imageAboutAnmation1 from "../../../public/images/aboutanmation.png";
-import imageAboutAnmation2 from "../../../public/images/about 2 anmation.png"; // تعديل الاسم
+import imageAboutAnmation2 from "../../../public/images/about 2 anmation.png";
 import imageAboutAnmation3 from "../../../public/images/aboutanmation.png";
 
 import { FaSyringe, FaStethoscope, FaChevronRight } from "react-icons/fa";
 import { GiMedicines } from "react-icons/gi";
 import { MdMedicalServices } from "react-icons/md";
 import { RiNumber1, RiNumber2, RiNumber3 } from "react-icons/ri";
-import "./AboutUs.css"
+import "./AboutUs.css";
 import { Link } from "react-router-dom";
- 
 
 const AboutUs = () => {
   return (
-    <div>
-      <div className="AboutPage py-5 ">
+    <section className="AboutPage">
       <img src={imageAboutAnmation2} alt="" className="imageAboutAnmation2" />
+      
       <div className="container pt-4">
-        <div className="row align-items-center imagefour">
-          <img src={imageAboutAnmation3} alt="" className="imageAboutAnmation3" style={{ width: "100px" }} />
+        <div className="row align-items-center">
+          <img src={imageAboutAnmation3} alt="" className="imageAboutAnmation3" />
 
-          <div className="col-lg-6 text-center">
+          {/* Images Section */}
+          <div className="col-lg-6 text-center mb-4 mb-lg-0">
             <div className="row p-3">
               <div className="col-6">
-                <img className="img-fluid mb-3 shadow image1" src={image1} alt="Doctor" />
-                <img className="img-fluid shadow image2" src={image2} alt="About" />
+                <img className="img-fluid mb-3 shadow about-image" src={image1} alt="Doctor" />
+                <img className="img-fluid shadow about-image" src={image2} alt="About" />
               </div>
               <div className="col-6">
-                <img className="img-fluid mb-3 shadow image3" src={image3} alt="Doctor" />
-                <img className="img-fluid shadow image4" src={image4} alt="About" />
+                <img className="img-fluid mb-3 shadow about-image" src={image3} alt="Doctor" />
+                <img className="img-fluid shadow about-image" src={image4} alt="About" />
               </div>
             </div>
           </div>
 
-          <div className="col-lg-6 mt-4 p-3">
+          {/* Content Section */}
+          <div className="col-lg-6 p-3">
             <div className="AboutAnmation">
-              <p className="text-warning fw-bold fs-2">About Us</p>
+              <p className="section-title">About Us</p>
               <img src={imageAboutAnmation1} alt="" className="imageAboutAnmation1" />
             </div>
 
-            <h2 className="fw-bold fs-1" style={{ zIndex: "2" }}>The Great Place Of Medical Hospital Center</h2>
-            <p className="text-muted mt-3 mb-3">
-              We provide the special tips and advice’s of health care treatment and high-level
-              technology involved in our hospital.
+            <h2 className="section-heading">The Perfect Place For Medical Excellence</h2>
+            <p className="section-description">
+              We provide specialized medical care, expert consultation, and advanced healthcare technology for comprehensive treatment and patient wellness.
             </p>
 
+            {/* Features Grid */}
             <div className="row mt-4">
-              <div className="col-md-6 col-sm-6">
-                <div className="d-flex align-items-center gap-2 p-3 mb-3 border border-danger rounded">
-                  <GiMedicines className="fs-3  bg-danger iconsabout" />
-                  <p className="mb-0 ">Emergency Help</p>
+              <div className="col-md-6 col-sm-6 mb-3">
+                <div className="feature-card">
+                  <GiMedicines className="feature-icon" />
+                  <p className="feature-text">Emergency Services</p>
                 </div>
               </div>
-              <div className="col-md-6 col-sm-6">
-                <div className="d-flex align-items-center gap-2 p-3 mb-3 border border-warning rounded">
-                  <MdMedicalServices className="fs-3 bg-warning  iconsabout" />
-                  <p className="mb-0">Qualified Doctors</p>
+              <div className="col-md-6 col-sm-6 mb-3">
+                <div className="feature-card">
+                  <MdMedicalServices className="feature-icon" />
+                  <p className="feature-text">Certified Doctors</p>
                 </div>
               </div>
-
-              <div className="col-md-6 col-sm-6">
-                <div className="d-flex align-items-center gap-2 p-3 mb-3 border border-info rounded">
-                  <FaStethoscope className="fs-3 bg-info  iconsabout" />
-                  <p className="mb-0">Best Professionals</p>
+              <div className="col-md-6 col-sm-6 mb-3">
+                <div className="feature-card">
+                  <FaStethoscope className="feature-icon" />
+                  <p className="feature-text">Expert Professionals</p>
                 </div>
               </div>
-              <div className="col-md-6 col-sm-6">
-                <div className="d-flex align-items-center gap-2 p-3 border border-primary rounded">
-                  <FaSyringe className="fs-3  bg-primary iconsabout" />
-                  <p className="mb-0">Medical Treatment</p>
+              <div className="col-md-6 col-sm-6 mb-3">
+                <div className="feature-card">
+                  <FaSyringe className="feature-icon" />
+                  <p className="feature-text">Quality Treatment</p>
                 </div>
               </div>
             </div>
 
-            <Link to="/AboutUsAll" className="btn btn-primary mt-4 fs-5">Read More</Link>
+            <Link to="/AboutUsAll" className="btn-read-more">
+              Read More
+              <FaChevronRight className="btn-icon" />
+            </Link>
           </div>
         </div>
       </div>
 
-      <div className=" working container py-5 mt-5 " style={{ padding: "100px  10px  " }}>
-        <h3 className="text-center text-warning">Working Process</h3>
-        <h1 className="text-center text-primary fw-bold fs-1">How We Work?</h1>
+      {/* Working Process Section */}
+      <section className="working-section">
+        <div className="container">
+          <p className="text-center section-title">Working Process</p>
+          <h1 className="text-center section-heading">How We Work?</h1>
 
-        <div className="container ">
-          <div className="row mt-4">
-         
-            <div className="  workingcard  col-lg-4 col-md-6 mb-3 mt-5">
-              <div className="card px-4 py-5 card1">
-                <h1 className="    d-flex gap-0">
-                  <RiNumber1 className="number1" style={{ fontSize: "43px", zIndex: "2" }} />
-                </h1>
-                <h4 className="mt-2">Make Appointment</h4>
-                <p className="mt-3 mb-4">
-                  It is a long established fact that a reader will be distracted by the readable content of.
+          <div className="row mt-5 justify-content-center">
+            {/* Card 1 */}
+            <div className="col-lg-4 col-md-6 mb-4">
+              <div className="working-card">
+                <div className="card-number">
+                  <RiNumber1 />
+                </div>
+                <h4 className="card-title">Schedule Appointment</h4>
+                <p className="card-description">
+                  Make an appointment with our experienced doctors at a time that suits your schedule and needs.
                 </p>
-                <button
-                  className="btn btn-primary d-flex align-items-center justify-content-center"
-                  style={{
-                    width: "fit-content",
-                    padding: " 10px 20px",
-                    gap: "8px"
-                  }}
-                >
+                <button className="card-btn">
                   View More
-                  <span className="bg-white  p-2 d-flex align-items-center justify-content-center" style={{ borderRadius: "6px" }}>
-                    <FaChevronRight className="text-dark" size={18} />
+                  <span className="btn-arrow">
+                    <FaChevronRight />
                   </span>
                 </button>
               </div>
             </div>
 
-            
-            <div className="col-lg-4 col-md-6 mb-3 mt-4">
-              <div className="  cardwork  px-4 py-5 card2"  >
-                <h1 className="   text-center  " >
-                  <RiNumber2 className="number2  " style={{ fontSize: "43px", }} />
-                </h1>
-                <h4 className="mt-2 ">Make Appointment</h4>
-                <p className="mt-3 mb-4 ">
-                  It is a long established fact that a reader will be distracted by the readable content of.
+            {/* Card 2 */}
+            <div className="col-lg-4 col-md-6 mb-4">
+              <div className="working-card working-card-featured">
+                <div className="card-number">
+                  <RiNumber2 />
+                </div>
+                <h4 className="card-title">Consult With Doctor</h4>
+                <p className="card-description">
+                  Discuss your health concerns with our qualified medical professionals for expert guidance.
                 </p>
-                <button
-                  className="btn btn-primary d-flex align-items-center justify-content-center"
-                  style={{
-                    width: "fit-content",
-                    padding: " 10px 20px",
-                    gap: "8px"
-                  }}
-                >
+                <button className="card-btn card-btn-featured">
                   View More
-                  <span className="bg-white  p-2 d-flex align-items-center justify-content-center" style={{ borderRadius: "6px" }}>
-                    <FaChevronRight className="text-dark" size={18} />
+                  <span className="btn-arrow">
+                    <FaChevronRight />
                   </span>
                 </button>
-
               </div>
             </div>
 
-           
-            <div className="col-lg-4 col-md-6 mb-3 mt-5">
-              <div className="card px-4 py-5 card1">
-                <h1 className="  d-flex gap-0">
-                  <RiNumber3 className="number1" style={{ fontSize: "43px", zIndex: "2" }} />
-                </h1>
-                <h4 className="mt-2">Make Appointment</h4>
-                <p className="mt-3 mb-4">
-                  It is a long established fact that a reader will be distracted by the readable content of.
+            {/* Card 3 */}
+            <div className="col-lg-4 col-md-6 mb-4">
+              <div className="working-card">
+                <div className="card-number">
+                  <RiNumber3 />
+                </div>
+                <h4 className="card-title">Receive Treatment</h4>
+                <p className="card-description">
+                  Complete your treatment with professional care and follow-up for optimal health recovery.
                 </p>
-                <button
-                  className="btn btn-primary d-flex align-items-center justify-content-center"
-                  style={{
-                    width: "fit-content",
-                    padding: " 10px 20px",
-                    gap: "8px"
-                  }}
-                >
+                <button className="card-btn">
                   View More
-                  <span className="bg-white  p-2 d-flex align-items-center justify-content-center" style={{ borderRadius: "6px" }}>
-                    <FaChevronRight className="text-dark" size={18} />
+                  <span className="btn-arrow">
+                    <FaChevronRight />
                   </span>
                 </button>
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-    </div>
-  )
-}
+      </section>
+    </section>
+  );
+};
 
-export default AboutUs
+export default AboutUs;

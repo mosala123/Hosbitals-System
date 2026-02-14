@@ -1,0 +1,77 @@
+.LatestNews {
+    background: linear-gradient(135deg, #f5f8fb 0%, #e3f2fd 100%);
+    position: relative;
+    overflow: hidden;
+    padding-top: 20px;
+}
+
+.LatestNews .card {
+    border: 1px solid #E3F2FD;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    box-shadow: 0 4px 12px rgba(0, 102, 204, 0.1);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.LatestNews .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 35px rgba(0, 102, 204, 0.2);
+    border-color: #0066CC;
+}
+
+.LatestNews .card-img-top {
+    border-radius: 15px 15px 0 0 !important;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.6s ease-in-out;
+}
+
+.LatestNews .card:hover .card-img-top {
+    transform: scale(1.08);
+}
+
+.LatestNews .card-title {
+    color: #1A1A2E;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.LatestNews .card-text {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.LatestNews .btn {
+    background: linear-gradient(135deg, #FF6B35 0%, #E55A1F 100%);
+    border: none;
+    color: white;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+}
+
+.LatestNews .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(255, 107, 53, 0.4);
+    background: linear-gradient(135deg, #E55A1F 0%, #C94813 100%);
+}
+
+.LatestNews .spinner-border {
+    color: #0066CC !important;
+    width: 50px;
+    height: 50px;
+    border-width: 4px;
+}
+
+@media (max-width: 768px) {
+    .LatestNews .card {
+        margin-bottom: 20px;
+    }
+}
